@@ -1,7 +1,9 @@
 # Shift Left
 
 ## Definition of Shift-Left
-![](Shift-Left.png)
+
+![](https://github.com/jhansenc/hello_world/blob/master/Shift-Left.png)
+
 The whole process of developing goods from the producer on the left and moving goods to the consumer on the right, this term typically refers to securing the goods closer to the source, the producer itself.
 
 ## Chainkit hardening today
