@@ -1,9 +1,9 @@
-# Hello, world!
+# Welcome to Chainkit!
+
+1. What is Chainkit?
+1. What is Chainkit for?
+1. What problem does it solve?
+1. Shift Left
 
 ***
-
-## Table of contents
-1. Stuff
-1. goes 
-1. here
 
