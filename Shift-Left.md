@@ -22,6 +22,7 @@ Once we reach the registry, a verifier process can always be utilized, along wit
 
 To complete the process of establishing a chain, the source along with its hash are hardened together and its manifest is sent to the output. This allows us to track individual components all the way back to the source, like a reverse merkle tree.
 
+![](https://github.com/jhansenc/hello_world/blob/master/Chain.png)
 
 ## Upcoming integrations
 
